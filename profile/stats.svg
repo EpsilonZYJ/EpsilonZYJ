@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Yujie Zhou&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 40, Total Commits  : 1649, Total PRs: 13, Total Issues: 4, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 40, Total Commits  : 1650, Total PRs: 13, Total Issues: 4, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 161.577947291392;
+        stroke-dashoffset: 161.5686925326633;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >1</text>
+      >0</text>
     </g>
   </g>
     </svg>
